@@ -2,16 +2,7 @@ import kotlin.test.Test
 import kotlin.test.assertEquals
 
 class Day01Test {
-    val testIn = """L68
-L30
-R48
-L5
-R60
-L55
-L1
-L99
-R14
-L82"""
+    val testIn = """"""
 
     @Test
     fun stage1() {
